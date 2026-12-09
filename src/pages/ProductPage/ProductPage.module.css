@@ -1,0 +1,8 @@
+.productPage { display: flex; gap: 40px; padding: 20px 0; }
+.imageContainer { flex: 1; }
+.imageContainer img { width: 100%; border-radius: 8px; object-fit: contain; max-height: 400px; }
+.info { flex: 1; display: flex; flex-direction: column; gap: 20px; }
+.priceRow { display: flex; align-items: center; gap: 15px; }
+.price { font-size: 32px; font-weight: bold; }
+.oldPrice { font-size: 20px; color: #999; text-decoration: line-through; }
+.description { line-height: 1.6; color: #555; }

@@ -1,0 +1,26 @@
+.subscribeForm {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+.subscribeForm input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.subscribeForm button {
+  padding: 8px 15px;
+  background: #339933;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 40px;
+  padding: 40px 20px;
+  width: 100%;
+}
